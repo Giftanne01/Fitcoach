@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FitCoach — Sign Up</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="auth-page">
+
+  <div class="auth-container">
+
+    <div class="auth-brand">
+      <a href="index.html"><h1 class="auth-logo">FitCoach</h1></a>
+      <p>Your transformation starts today.</p>
+    </div>
+
+    <div class="auth-card">
+      <h2>Create Account</h2>
+
+      <div id="auth-error" class="auth-error" style="display:none;"></div>
+
+      <div class="form-group">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" placeholder="Your name" />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com" />
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Min 6 characters" />
+      </div>
+
+      <button class="btn btn-primary" id="signup-btn" style="width:100%; margin-top:1rem;">
+        Create My Account
+      </button>
+
+      <div class="auth-divider">
+        <span>or</span>
+      </div>
+
+      <button class="btn btn-secondary" id="google-btn" style="width:100%;">
+         Continue with Google
+      </button>
+
+      <p class="auth-switch">
+        Already have an account? <a href="login.html">Sign in</a>
+      </p>
+    </div>
+
+  </div>
+
+  <div class="auth-image">
+    <div class="auth-image-overlay">
+      <blockquote>
+        "Take care of your body. It's the only place you have to live."
+      </blockquote>
+    </div>
+  </div>
+
+  <script type="module" src="auth.js"></script>
+</body>
+</html>

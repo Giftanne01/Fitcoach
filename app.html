@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FitCoach — Dashboard</title>
+ <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1 id="logo">FitCoach</h1>
+    <nav class="nav-links">
+      <button class="nav-link" id="nav-workout">Workout</button>
+      <button class="nav-link" id="nav-meals">Meals</button>
+      <button class="nav-link" id="nav-progress">Progress</button>
+      <button class="nav-link" id="logout-btn">Sign Out</button>
+    </nav>
+  </header>
+
+  <main id="app">
+
+    <!-- PROFILE SETUP SECTION -->
+    <section id="profile-section" class="card">
+      <h2 class="section-title">⚡ YOUR PROFILE</h2>
+
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Enter your name" />
+        </div>
+        <div class="form-group">
+          <label for="age">Age</label>
+          <input type="number" id="age" placeholder="e.g. 24" min="10" max="80" />
+        </div>
+        <div class="form-group">
+          <label for="weight">Weight (kg)</label>
+          <input type="number" id="weight" placeholder="e.g. 75" min="30" max="300" />
+        </div>
+        <div class="form-group">
+          <label for="height">Height (cm)</label>
+          <input type="number" id="height" placeholder="e.g. 175" min="100" max="250" />
+        </div>
+        <div class="form-group">
+          <label for="goal">Primary Goal</label>
+          <select id="goal">
+            <option value="">-- Select Goal --</option>
+            <option value="bulk">Build Muscle / Bulk</option>
+            <option value="cut">Lose Weight / Cut</option>
+            <option value="endurance">Improve Endurance</option>
+            <option value="tone">Maintain & Tone</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="location">Workout Location</label>
+          <select id="location">
+            <option value="">-- Select Location --</option>
+            <option value="gym">Gym Only</option>
+            <option value="home">Home Only</option>
+            <option value="both">Both Gym & Home</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- DAYS AVAILABLE -->
+      <div class="form-group" style="margin-top: 1.5rem;">
+        <label>Days Available Per Week</label>
+        <div class="days-grid">
+          <label class="day-chip"><input type="checkbox" value="Monday" /> Mon</label>
+          <label class="day-chip"><input type="checkbox" value="Tuesday" /> Tue</label>
+          <label class="day-chip"><input type="checkbox" value="Wednesday" /> Wed</label>
+          <label class="day-chip"><input type="checkbox" value="Thursday" /> Thu</label>
+          <label class="day-chip"><input type="checkbox" value="Friday" /> Fri</label>
+          <label class="day-chip"><input type="checkbox" value="Saturday" /> Sat</label>
+          <label class="day-chip"><input type="checkbox" value="Sunday" /> Sun</label>
+        </div>
+      </div>
+
+      <button class="btn btn-primary" id="save-profile-btn" style="margin-top:1.5rem;">
+         SAVE & GENERATE MY PLAN
+      </button>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" style="display:none;">
+
+      <!-- WELCOME BANNER -->
+      <div class="welcome-banner">
+        <div>
+          <p class="welcome-sub">WELCOME BACK</p>
+          <h2 id="dashboard-name">—</h2>
+        </div>
+        <button class="btn btn-secondary" id="edit-profile-btn"> Edit Profile</button>
+      </div>
+
+      <!-- STATS ROW -->
+      <div class="stats-row">
+        <div class="stat-card">
+          <span class="stat-label">GOAL</span>
+          <span class="stat-value" id="stat-goal">—</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">WEIGHT</span>
+          <span class="stat-value" id="stat-weight">— kg</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">AGE</span>
+          <span class="stat-value" id="stat-age">—</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">DAYS/WEEK</span>
+          <span class="stat-value" id="stat-days">—</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">LOCATION</span>
+          <span class="stat-value" id="stat-location">—</span>
+        </div>
+      </div>
+
+      <!-- WORKOUT PLAN -->
+      <div class="card">
+        <h2 class="section-title"> YOUR WORKOUT PLAN</h2>
+        <div id="workout-plan-container"></div>
+      </div>
+
+      <!-- DIET PLAN -->
+      <div class="card">
+        <h2 class="section-title"> YOUR MEAL PLAN</h2>
+        <div id="diet-summary" class="diet-summary"></div>
+        <div id="meal-plan-container"></div>
+      </div>
+
+      <!-- ACCOUNTABILITY -->
+      <div class="card" id="accountability-card">
+        <h2 class="section-title">⚡ ACCOUNTABILITY</h2>
+        <div id="encouragement-box" class="encouragement-box"></div>
+        <div class="water-tracker">
+          <h3> Daily Water Tracker</h3>
+          <p class="water-goal" id="water-goal">Goal: — glasses</p>
+          <div id="water-cups" class="water-cups"></div>
+        </div>
+      </div>
+
+      <!-- PROGRESS TRACKER -->
+      <div class="card">
+        <h2 class="section-title"> PROGRESS TRACKER</h2>
+        <div class="streak-banner">
+          <div class="streak-info">
+            <span class="streak-number" id="streak-count">0</span>
+            <span class="streak-label">DAY STREAK </span>
+          </div>
+          <div class="streak-info">
+            <span class="streak-number" id="total-workouts">0</span>
+            <span class="streak-label">TOTAL WORKOUTS</span>
+          </div>
+          <div class="streak-info">
+            <span class="streak-number" id="this-week-count">0</span>
+            <span class="streak-label">THIS WEEK</span>
+          </div>
+        </div>
+        <div class="log-workout-box">
+          <h3>Log Today's Workout</h3>
+          <div class="log-controls">
+            <select id="log-workout-select">
+              <option value="">-- Select workout completed --</option>
+            </select>
+            <button class="btn btn-primary" id="log-workout-btn">LOG IT </button>
+          </div>
+        </div>
+        <div class="history-section">
+          <h3>Recent History</h3>
+          <div id="workout-history"></div>
+        </div>
+      </div>
+
+      <!-- BMI & CALORIES -->
+      <div class="card">
+        <h2 class="section-title"> YOUR HEALTH METRICS</h2>
+        <div class="metrics-grid">
+          <div class="metric-block">
+            <p class="metric-label">BODY MASS INDEX</p>
+            <p class="metric-value" id="bmi-value">—</p>
+            <p class="metric-tag" id="bmi-tag">—</p>
+            <div class="bmi-bar-container">
+              <div class="bmi-bar-fill" id="bmi-bar"></div>
+            </div>
+            <div class="bmi-scale">
+              <span>Underweight</span>
+              <span>Normal</span>
+              <span>Overweight</span>
+              <span>Obese</span>
+            </div>
+          </div>
+          <div class="metric-block">
+            <p class="metric-label">DAILY CALORIES (TDEE)</p>
+            <p class="metric-value" id="tdee-value">—</p>
+            <p class="metric-tag">kcal per day</p>
+            <div class="calorie-breakdown" id="calorie-breakdown"></div>
+          </div>
+        </div>
+        <div class="ideal-weight-box">
+          <p class="metric-label"> INSIGHT</p>
+          <p id="health-insight">—</p>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast">
+    <span id="toast-message"></span>
+    <button id="toast-close">✕</button>
+  </div>
+
+ <script src="data/workouts.js"></script>
+  <script src="data/meals.js"></script>
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>

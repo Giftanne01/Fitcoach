@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FitCoach — Pricing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="landing-page">
+
+  <!-- NAVBAR -->
+  <nav class="landing-nav">
+    <a href="index.html"><h1 class="nav-logo">FitCoach</h1></a>
+    <div class="nav-links-landing">
+      <a href="index.html#features">Features</a>
+      <a href="about.html">About</a>
+      <a href="pricing.html" style="color: var(--accent);">Pricing</a>
+      <a href="login.html" class="nav-btn-outline">Sign In</a>
+      <a href="signup.html" class="nav-btn-filled">Get Started</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="pricing-hero">
+    <span class="section-badge">PRICING</span>
+    <h1 class="pricing-title">Simple, transparent pricing.<br/><span class="hero-accent">No surprises.</span></h1>
+    <p class="pricing-subtitle">Start free forever. Upgrade when you're ready to unlock the full FitCoach experience.</p>
+
+    <!-- TOGGLE -->
+    <div class="billing-toggle">
+      <span id="monthly-label" class="toggle-label active">Monthly</span>
+      <div class="toggle-switch" id="billing-toggle">
+        <div class="toggle-knob"></div>
+      </div>
+      <span id="annual-label" class="toggle-label">Annual <span class="save-badge">Save 20%</span></span>
+    </div>
+  </section>
+
+  <!-- PRICING CARDS -->
+  <section class="pricing-section">
+    <div class="pricing-grid">
+
+      <!-- FREE -->
+      <div class="pricing-card">
+        <div class="pricing-card-header">
+          <p class="plan-name">Free</p>
+          <div class="plan-price">
+            <span class="price-amount">$0</span>
+            <span class="price-period">/ forever</span>
+          </div>
+          <p class="plan-desc">Perfect for getting started on your fitness journey.</p>
+        </div>
+        <ul class="plan-features">
+          <li class="feature-item included">✅ Personalized workout plan</li>
+          <li class="feature-item included">✅ Basic meal plan</li>
+          <li class="feature-item included">✅ Water tracker</li>
+          <li class="feature-item included">✅ Progress logging</li>
+          <li class="feature-item included">✅ BMI calculator</li>
+          <li class="feature-item excluded">❌ Advanced analytics</li>
+          <li class="feature-item excluded">❌ Custom workout builder</li>
+          <li class="feature-item excluded">❌ Video exercise guides</li>
+          <li class="feature-item excluded">❌ Priority support</li>
+        </ul>
+        <a href="signup.html" class="btn btn-secondary" style="width:100%; text-align:center; display:block;">
+          Get Started Free
+        </a>
+      </div>
+
+      <!-- PRO — RECOMMENDED -->
+      <div class="pricing-card pricing-card-featured">
+        <div class="featured-badge">⭐ MOST POPULAR</div>
+        <div class="pricing-card-header">
+          <p class="plan-name">Pro</p>
+          <div class="plan-price">
+            <span class="price-amount" id="pro-price">$9</span>
+            <span class="price-period" id="pro-period">/ month</span>
+          </div>
+          <p class="plan-desc">For serious athletes who want the full coaching experience.</p>
+        </div>
+        <ul class="plan-features">
+          <li class="feature-item included">✅ Everything in Free</li>
+          <li class="feature-item included">✅ Advanced analytics</li>
+          <li class="feature-item included">✅ Custom workout builder</li>
+          <li class="feature-item included">✅ Video exercise guides</li>
+          <li class="feature-item included">✅ Macro tracking</li>
+          <li class="feature-item included">✅ Workout history export</li>
+          <li class="feature-item included">✅ Email support</li>
+          <li class="feature-item excluded">❌ 1-on-1 coaching calls</li>
+          <li class="feature-item excluded">❌ Custom meal plans</li>
+        </ul>
+        <a href="signup.html" class="btn btn-primary" style="width:100%; text-align:center; display:block;">
+          Start Pro — Free 7 Days
+        </a>
+      </div>
+
+      <!-- ELITE -->
+      <div class="pricing-card">
+        <div class="pricing-card-header">
+          <p class="plan-name">Elite</p>
+          <div class="plan-price">
+            <span class="price-amount" id="elite-price">$24</span>
+            <span class="price-period" id="elite-period">/ month</span>
+          </div>
+          <p class="plan-desc">The complete package for those who refuse to settle for less.</p>
+        </div>
+        <ul class="plan-features">
+          <li class="feature-item included">✅ Everything in Pro</li>
+          <li class="feature-item included">✅ 1-on-1 coaching calls</li>
+          <li class="feature-item included">✅ Custom meal plans</li>
+          <li class="feature-item included">✅ Body composition tracking</li>
+          <li class="feature-item included">✅ Supplement guide</li>
+          <li class="feature-item included">✅ Priority support 24/7</li>
+          <li class="feature-item included">✅ Early access to features</li>
+          <li class="feature-item included">✅ Private community access</li>
+          <li class="feature-item included">✅ Monthly check-in calls</li>
+        </ul>
+        <a href="signup.html" class="btn btn-secondary" style="width:100%; text-align:center; display:block;">
+          Go Elite
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- COMPARISON TABLE -->
+  <section class="comparison-section">
+    <div class="features-header">
+      <span class="section-badge">COMPARE PLANS</span>
+      <h2>Everything side by side</h2>
+    </div>
+    <div class="comparison-table-wrapper">
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Free</th>
+            <th class="highlight-col">Pro</th>
+            <th>Elite</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Personalized workout plan</td>
+            <td>✅</td><td class="highlight-col">✅</td><td>✅</td>
+          </tr>
+          <tr>
+            <td>Meal plan with macros</td>
+            <td>Basic</td><td class="highlight-col">Full</td><td>Custom</td>
+          </tr>
+          <tr>
+            <td>Progress tracking</td>
+            <td>✅</td><td class="highlight-col">✅</td><td>✅</td>
+          </tr>
+          <tr>
+            <td>Water & accountability reminders</td>
+            <td>✅</td><td class="highlight-col">✅</td><td>✅</td>
+          </tr>
+          <tr>
+            <td>BMI & calorie calculator</td>
+            <td>✅</td><td class="highlight-col">✅</td><td>✅</td>
+          </tr>
+          <tr>
+            <td>Advanced analytics</td>
+            <td>❌</td><td class="highlight-col">✅</td><td>✅</td>
+          </tr>
+          <tr>
+            <td>Video exercise guides</td>
+            <td>❌</td><td class="highlight-col">✅</td><td>✅</td>
+          </tr>
+          <tr>
+            <td>Custom workout builder</td>
+            <td>❌</td><td class="highlight-col">✅</td><td>✅</td>
+          </tr>
+          <tr>
+            <td>1-on-1 coaching calls</td>
+            <td>❌</td><td class="highlight-col">❌</td><td>✅</td>
+          </tr>
+          <tr>
+            <td>Priority support</td>
+            <td>❌</td><td class="highlight-col">Email</td><td>24/7</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section">
+    <div class="features-header">
+      <span class="section-badge">FAQ</span>
+      <h2>Common questions</h2>
+    </div>
+    <div class="faq-grid">
+      <div class="faq-item">
+        <h3>Can I cancel anytime?</h3>
+        <p>Yes — no contracts, no commitments. Cancel your subscription at any time with one click.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is the free plan really free?</h3>
+        <p>100%. No credit card required. The free plan includes everything you need to get started and stay consistent.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What happens after my Pro trial?</h3>
+        <p>After 7 days, you'll be asked to enter payment details. We'll remind you 2 days before the trial ends.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can I switch plans later?</h3>
+        <p>Absolutely. Upgrade or downgrade at any time. Changes take effect on your next billing cycle.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Do you offer student discounts?</h3>
+        <p>Yes! Students get 30% off Pro and Elite plans. Contact us with your student email to claim.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is my data safe?</h3>
+        <p>Your data is encrypted and stored securely on Firebase. We never sell your personal information.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <h2>Start training smarter today.</h2>
+    <p>Join thousands already crushing their goals with FitCoach.</p>
+    <a href="signup.html" class="btn-hero-primary">Get Started — It's Free</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="landing-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <h3>FitCoach</h3>
+        <p>Your personal fitness partner.</p>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="login.html">Login</a>
+        <a href="signup.html">Sign Up</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 FitCoach. Built with 💪 and code.</p>
+  </footer>
+
+  <script>
+    // ================================
+    // BILLING TOGGLE
+    // ================================
+    const toggle = document.getElementById('billing-toggle');
+    const monthlyLabel = document.getElementById('monthly-label');
+    const annualLabel = document.getElementById('annual-label');
+    const proPrice = document.getElementById('pro-price');
+    const elitePrice = document.getElementById('elite-price');
+    const proPeriod = document.getElementById('pro-period');
+    const elitePeriod = document.getElementById('elite-period');
+
+    let isAnnual = false;
+
+    toggle.addEventListener('click', () => {
+      isAnnual = !isAnnual;
+      toggle.classList.toggle('active', isAnnual);
+      monthlyLabel.classList.toggle('active', !isAnnual);
+      annualLabel.classList.toggle('active', isAnnual);
+
+      if (isAnnual) {
+        proPrice.textContent = '$7';
+        elitePrice.textContent = '$19';
+        proPeriod.textContent = '/ month, billed annually';
+        elitePeriod.textContent = '/ month, billed annually';
+      } else {
+        proPrice.textContent = '$9';
+        elitePrice.textContent = '$24';
+        proPeriod.textContent = '/ month';
+        elitePeriod.textContent = '/ month';
+      }
+    });
+  </script>
+
+</body>
+</html>
